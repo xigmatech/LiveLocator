@@ -1,0 +1,9 @@
+node_modules/
+*.db
+*.db-*
+.expo/
+dist/
+.env
+
+data/
+/.vs
